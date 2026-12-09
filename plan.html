@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Trip | Swat Valley Travel Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="brand">Explore Pakistan</span>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="visit.html">Visitor Info</a>
+        <a href="plan.html">Plan Your Trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1 id="page-title">Plan Your Swat Trip</h1>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Traveller Details</legend>
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Your full name" required autofocus>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="mobile">Mobile number</label>
+        <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="11 digits starting with 03, e.g. 03001234567">
+        <label for="city">Departure city</label>
+        <input type="text" id="city" name="city" list="cities">
+        <datalist id="cities"><option value="Islamabad"><option value="Lahore"><option value="Karachi"><option value="Peshawar"><option value="Rawalpindi"></datalist>
+        <label for="travellers">Travellers</label>
+        <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+      </fieldset>
+      <fieldset>
+        <legend>Trip Preferences</legend>
+        <label for="arrival">Arrival date</label>
+        <input type="date" id="arrival" name="arrival" min="2026-12-09" required>
+        <label for="atime">Arrival time</label>
+        <input type="time" id="atime" name="atime">
+        <label>Trip type</label>
+        <label class="inline"><input type="radio" name="trip" value="solo" checked> Solo</label>
+        <label class="inline"><input type="radio" name="trip" value="family"> Family</label>
+        <label class="inline"><input type="radio" name="trip" value="friends"> Friends</label>
+        <label for="transport">Transport</label>
+        <select id="transport" name="transport">
+          <optgroup label="By road"><option value="car" selected>Private car</option><option value="bus">Bus</option><option value="jeep">Jeep</option></optgroup>
+          <optgroup label="By air or rail"><option value="flight">Flight to Peshawar</option><option value="train">Train to Peshawar</option></optgroup>
+        </select>
+        <label>Activities</label>
+        <label class="inline"><input type="checkbox" name="activities" value="photography"> Photography</label>
+        <label class="inline"><input type="checkbox" name="activities" value="hiking"> Hiking</label>
+        <label class="inline"><input type="checkbox" name="activities" value="food"> Food tour</label>
+        <label class="inline"><input type="checkbox" name="activities" value="history"> History walk</label>
+        <label for="budget">Budget per person</label>
+        <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+        <label for="requests">Special requests</label>
+        <textarea id="requests" name="requests" rows="4" cols="40" maxlength="250"></textarea>
+        <label class="inline"><input type="checkbox" name="agree" value="yes" required> I agree to be contacted</label>
+      </fieldset>
+      <button type="submit">Send Plan</button>
+      <button type="reset">Clear</button>
+    </form>
+  </div>
+  <footer>
+    <div class="container">
+      <address>Email: <a href="mailto:info@explorepakistan.example">info@explorepakistan.example</a></address>
+      <p>Image credits: illustrations created for this project (free to use); replace with Pixabay or Unsplash photos if desired.</p>
+      <p>&copy; 2026 Explore Pakistan. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
