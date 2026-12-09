@@ -1,0 +1,79 @@
+/* Swat Valley theme colours:
+   #14543c -> pine forest green (primary)
+   #e8b923 -> emerald-gold accent
+   #eef5f0 -> mist background */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+body{font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.7;background-color:#eef5f0;color:#1d2b26;}
+
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:#14543c;line-height:1.25;}
+h1{font-size:2.6rem;}
+h2{font-size:1.8rem;margin-bottom:0.6em;text-transform:uppercase;letter-spacing:1px;}
+h3{font-size:1.3rem;margin-bottom:0.4em;}
+
+#page-title{color:#14543c;text-align:center;padding:1.2rem 0 0.6rem;}
+
+.card{padding:16px;border:1px solid #c5d8cc;border-radius:12px;margin:0 0 1.4rem;box-shadow:0 4px 14px rgba(20,84,60,0.15);background-color:#fff;}
+
+.container{max-width:1100px;margin:0 auto;padding:0 1rem;width:100%;} /* px max-width, % width */
+
+header nav a{color:#fff;text-decoration:none;margin-right:1.2rem;font-weight:600;}
+aside dt{font-weight:bold;color:#14543c;}
+
+a:hover{color:#e8b923;text-decoration:underline;}
+tbody tr:nth-child(even){background-color:#eef5f0;}
+input:focus,textarea:focus,select:focus{border-color:#e8b923;outline:2px solid rgba(232,185,35,0.4);}
+
+header{background-color:#14543c;color:#fff;padding:0.8rem 0;}
+header .brand{display:inline-block;font-family:Georgia,serif;font-size:1.4rem;color:#e8b923;margin-right:1.5rem;}
+header nav{display:inline-block;}
+
+main{flex:3;}
+aside{flex:1;background-color:#fff;border-left:4px solid #e8b923;padding:1rem 1.2rem;border-radius:8px;align-self:flex-start;}
+.content{display:flex;gap:1.5rem;margin:1.5rem 0;} /* rem unit for gap */
+
+figure#hero{margin:0 0 1.5rem;}
+figure#hero img{width:100%;border-radius:10px;}
+figcaption{font-size:0.9rem;color:#4b5d55;text-align:center;padding-top:0.4rem;}
+img{max-width:100%;height:auto;display:block;border-radius:8px;}
+section{margin-bottom:2rem;}
+aside dd{margin-left:0;color:#34453d;}
+aside dt{margin-top:0.6rem;}
+main ol,main ul{margin-left:1.4rem;margin-bottom:1rem;}
+details{background:#fff;border:1px solid #c5d8cc;border-radius:8px;padding:0.6rem 1rem;margin-bottom:0.7rem;}
+summary{cursor:pointer;font-weight:600;color:#14543c;}
+
+table{border-collapse:collapse;width:100%;margin:1rem 0 2rem;background:#fff;}
+caption{caption-side:top;font-weight:bold;font-size:1.1rem;color:#14543c;padding:0.6rem 0;text-align:left;}
+th{background-color:#14543c;color:#fff;padding:0.6rem 0.8rem;text-align:left;}
+td{padding:0.6rem 0.8rem;border-bottom:1px solid #d6e3db;}
+tfoot td{font-weight:bold;background-color:#f6ecc4;}
+td img.icon{width:32px;display:inline-block;vertical-align:middle;}
+
+form{background:#fff;padding:1.5rem;border-radius:12px;}
+fieldset{border:1px solid #c5d8cc;border-radius:10px;padding:1rem 1.2rem;margin-bottom:1.5rem;}
+legend{font-weight:bold;color:#14543c;padding:0 0.4rem;}
+label{display:block;margin:0.7rem 0 0.25rem;font-weight:600;}
+input[type="text"],input[type="email"],input[type="tel"],input[type="number"],input[type="date"],input[type="time"],select,textarea{width:100%;padding:0.55rem 0.7rem;border:1px solid #9db3a6;border-radius:8px;font-size:1rem;font-family:inherit;}
+label.inline{display:inline-block;font-weight:normal;margin-right:1rem;}
+button{padding:0.7rem 1.4rem;border:none;border-radius:8px;background-color:#14543c;color:#fff;font-size:1rem;cursor:pointer;margin-right:0.6rem;}
+button:hover{background-color:#e8b923;color:#14543c;}
+
+footer{background-color:#14543c;color:#e6f0ea;padding:1.4rem 0;margin-top:2rem;font-size:0.95rem;}
+footer a{color:#e8b923;}
+.back-top{display:inline-block;margin-top:1rem;}
+
+@media (max-width:700px){
+  .content{flex-direction:column;}
+  aside{border-left:none;border-top:4px solid #e8b923;}
+  header nav{display:block;margin-top:0.5rem;}
+  header nav a{display:block;margin:0.3rem 0;}
+  h1{font-size:2rem;}
+}
+
+/* Specificity proof: three conflicting rules for <p class="proof" id="proof-id"> */
+p{color:#2e7d32;}          /* element: 0,0,1 */
+.proof{color:#1565c0;}     /* class:   0,1,0 */
+#proof-id{color:#c62828;}  /* id:      1,0,0 */
+/* Red (#proof-id) wins: an ID selector has higher specificity than a class or element selector. */
